@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Calculate perimeter of rectangle</h1>
+<label>Enter a width please:</label>
+<input id="width">
+<br>
+<br>
+<label>Enter a height please:</label>
+<input id="height">
+<br>
+<button onclick="CalculatePerimeter()">Calculate</button>
+<br>
+<p id="result"></p>
+
+<script>
+    function CalculatePerimeter () {
+        let width = Number(document.getElementById('width').value);
+        let height = Number(document.getElementById('height').value);
+        let perimeter = (width + height) * 2
+
+        document.getElementById('result').innerHTML = "the perimeter is " + Math.round(perimeter, 2);
+    }
+</script>
+</body>
+</html>

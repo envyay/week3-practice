@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Calculate average of array</h1>
+<label>Enter the array please(type number and at least 2 digit, separated by comma):</label>
+<input id="arrayInput">
+<br>
+<br>
+<button onclick="CalculateAverage()">Calculate</button>
+<br>
+<p id="result"></p>
+
+<script>
+    function CalculateAverage () {
+        let arr = document.getElementById("arrayInput").value.split(",");
+        let sum = 0;
+        for (let i = 0; i < arr.length; i++) {
+            sum += Number(arr[i]);
+
+            document.getElementById("result").innerText = "Average = " + (sum / arr.length);
+        }
+    }
+</script>
+</body>
+</html>

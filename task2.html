@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Calculate BMI</h1>
+<label>Enter a weight please(kg):</label>
+<input id="weight">
+<br>
+<br>
+<label>Enter a height please(m):</label>
+<input id="height">
+<br>
+<button onclick="CalculateBMI()">Calculate</button>
+<br>
+<p id="result"></p>
+
+<script>
+    function CalculateBMI () {
+        let weight = Number(document.getElementById('weight').value);
+        let height = Number(document.getElementById('height').value);
+        let BMI = weight / (height * height);
+
+        document.getElementById('result').innerHTML = "the BMI is " + Math.round(BMI, 2);
+    }
+</script>
+</body>
+</html>

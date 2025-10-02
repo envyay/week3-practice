@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<body>
+<h1>Find max in array</h1>
+<label>Enter the array please(type number and separated by comma):</label>
+<input id="arrayInput">
+<br>
+<br>
+<button onclick="findMax()">Calculate</button>
+<br>
+<p id="result"></p>
+
+<script>
+    function findMax () {
+        let arr = document.getElementById("arrayInput").value.split(",");
+        let max = Number(arr[0]);
+        for (let i = 0; i < arr.length; i++) {
+            let num = Number(arr[i]);
+            if (num > max){
+                max = num;
+            }
+
+            document.getElementById("result").innerText = "Max = " + max;
+        }
+    }
+</script>
+</body>
+</body>
+</html>

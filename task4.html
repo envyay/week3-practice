@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Calculate total minute</h1>
+<label>Enter number of hours please:</label>
+<input id="hour">
+<br>
+<br>
+<label>Enter number of minutes please:</label>
+<input id="minute">
+<br>
+<button onclick="CalculateTotalMinute()">Calculate</button>
+<br>
+<p id="result"></p>
+
+<script>
+    function CalculateTotalMinute () {
+        let hour = Number(document.getElementById('hour').value);
+        let minute = Number(document.getElementById('minute').value);
+        let totalMinute = (hour * 60) + minute;
+
+        document.getElementById('result').innerHTML = "the total minute is " + totalMinute;
+    }
+</script>
+</body>
+</html>
